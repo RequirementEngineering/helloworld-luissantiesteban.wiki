@@ -6,6 +6,8 @@ By design, a blockchain is resistant to modification of the data. It is "an open
 
 
 **SRS**
+
+
 software requirements specification (SRS) is a description of a software system to be developed. It is modeled after business requirements specification (CONOPS), also known as a stakeholder requirements specification (StRS).[citation needed] The software requirements specification lays out functional and non-functional requirements, and it may include a set of use cases that describe user interactions that the software must provide.
 
 
@@ -17,6 +19,5 @@ Data sciencie
 
 
 **Data Science**
-
 
 Data science is an interdisciplinary field that uses scientific methods, processes, algorithms and systems to extract knowledge and insights from data in various forms, both structured and unstructured, similar to data mining.
